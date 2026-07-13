@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <connectionStrings>
+    <add name="MyConstring"
+         connectionString="Data Source=|DataDirectory|\IMS_DB.sdf"
+         providerName="Microsoft.SqlServerCe.Client.4.0" />
+  </connectionStrings>
+
+  <startup useLegacyV2RuntimeActivationPolicy="true">
+    <supportedRuntime version="v4.0"/>
+  </startup>
+  
+</configuration>
